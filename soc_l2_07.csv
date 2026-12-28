@@ -1,0 +1,13 @@
+simulation,id,utc,path,labels,source_type,asset,user,result,method,src_ip,src_port,sshd_pid,auth_line,event_id,record,pid,process_guid,image,parent_image,parent_guid,parent_pid,query,answer,dst_ip,dst_port,transport,operation,auid,session,audit_serial,detected_at,sensor
+True,K1,2026-12-18T09:10:00Z,/home/svc_sync/.ssh/authorized_keys,K-A,inventory,LN-02,,,,,,,,,,,,,,,,,,,,,,,,,,
+True,B1,2026-12-18T09:12:30Z,,,sshd,LN-02,svc_sync,accepted,publickey,10.44.8.5,49220,2850,1,,,,,,,,,,,,,,,,,,,
+True,W1,2026-12-18T09:14:02Z,,,Sysmon,WIN-07,LAB\mira,,,,,,,1,4161,3648,{8905C3C6-94A2-6943-BC00-000000000100},powershell.exe,WINWORD.EXE,{8905C3C6-9476-6943-A900-000000000100},2460,,,,,,,,,,,
+True,W2,2026-12-18T09:14:04Z,,,Sysmon,WIN-07,LAB\mira,,,,,,,22,4162,3648,{8905C3C6-94A2-6943-BC00-000000000100},powershell.exe,,,,sync-gw.test,192.0.2.77,,,,,,,,,
+True,W3,2026-12-18T09:14:06Z,,,Sysmon,WIN-07,LAB\mira,,,10.44.8.21,51044,,,3,4163,3648,{8905C3C6-94A2-6943-BC00-000000000100},powershell.exe,,,,,,192.0.2.77,80,tcp,,,,,,
+True,W4,2026-12-18T09:14:20Z,,,Sysmon,WIN-07,LAB\mira,,,,,,,1,4164,4112,{8905C3C6-94B4-6943-C300-000000000100},ssh.exe,powershell.exe,{8905C3C6-94A2-6943-BC00-000000000100},3648,,,,,,,,,,,
+True,W5,2026-12-18T09:14:21Z,,,Sysmon,WIN-07,LAB\mira,,,10.44.8.21,51822,,,3,4165,4112,{8905C3C6-94B4-6943-C300-000000000100},ssh.exe,,,,,,10.44.8.32,22,tcp,,,,,,
+True,L1,2026-12-18T09:14:25Z,,,sshd,LN-02,svc_sync,accepted,password,10.44.8.21,51822,3021,2,,,,,,,,,,,,,,,,,,,
+True,L2,2026-12-18T09:14:26Z,,,auditd,LN-02,svc_sync,success,,,,3021,,,,,,,,,,,,,,,login,1042,74,8289,,
+True,L3,2026-12-18T09:14:41Z,/home/svc_sync/.ssh/authorized_keys,,auditd,LN-02,,success,,,,,,,,3070,,,,,,,,,,,write,1042,74,8307,,
+True,L4,2026-12-18T09:14:43Z,/home/svc_sync/.ssh/authorized_keys,,FIM,LN-02,,,,,,,,,,,,,,,,,,,,,modified,,,,2026-12-18T09:14:43Z,lab-file-monitor
+True,K2,2026-12-18T09:14:48Z,/home/svc_sync/.ssh/authorized_keys,K-A|K-B,inventory,LN-02,,,,,,,,,,,,,,,,,,,,,,,,,,

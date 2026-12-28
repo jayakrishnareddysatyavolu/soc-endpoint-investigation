@@ -1,0 +1,9 @@
+zeek version 9.0.2
+10.44.8.21 51822 -> 10.44.8.32 22 CQwFQu2Qy5R4w1L0vg
+DNS sync-gw.test ['192.0.2.77']
+DNS sync-gw.test ['192.0.2.77']
+CXdRje2byEKuDzgE68 GET /check.txt 200
+CuZlcq29uXfi5BLdt2 GET /pulse 204
+CHkocz4IpjFkahVVHl GET /pulse 204
+C9Zgps4a00GFEK53Dh GET /pulse 204
+PASS  SSH tuple, two DNS exchanges and four HTTP joins

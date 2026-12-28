@@ -1,0 +1,18 @@
+utc,asset,ref,observation,interpretation
+2026-12-18T09:10:00Z,LN-02,K1,Only K-A recorded,Starting inventory
+2026-12-18T09:12:30Z,LN-02,B1,Public key accepted from 10.44.8.5:49220,Expected source and method / fingerprint missing
+2026-12-18T09:14:02Z,WIN-07,W1,WINWORD.EXE starts powershell.exe PID 3648,Suspicious process lineage
+2026-12-18T09:14:04Z,WIN-07,W2 + F1-2,sync-gw.test resolves to 192.0.2.77,Same PowerShell GUID
+2026-12-18T09:14:06Z,WIN-07,W3,TCP from port 51044 to 192.0.2.77:80,Same PowerShell GUID
+2026-12-18T09:14:06.025Z,WIN-07,F6-7,GET /check.txt returns 200 / 12 bytes,Lab text only
+2026-12-18T09:14:20Z,WIN-07,W4,PowerShell starts ssh.exe PID 4112,Child process linked by parent GUID
+2026-12-18T09:14:21Z,WIN-07,W5 + F15-16,TCP 10.44.8.21:51822 to 10.44.8.32:22 / SSH banners,Start of connection only
+2026-12-18T09:14:25Z,LN-02,L1,Password accepted for svc_sync from 10.44.8.21:51822,Violates both P1 constraints
+2026-12-18T09:14:26Z,LN-02,L2,sshd 3021 opens session 74 with AUID 1042,Connects login to audit trail
+2026-12-18T09:14:41Z,LN-02,L3,Session 74 writes authorized_keys / serial 8307,Successful write
+2026-12-18T09:14:43Z,LN-02,L4,Integrity monitor detects modification,Two seconds after write
+2026-12-18T09:14:48Z,LN-02,K2,Inventory now K-A and K-B,Unapproved extra label / use unknown
+2026-12-18T09:14:55Z,LN-02,F18-19,sync-gw.test resolves to 192.0.2.77,Shared destination
+2026-12-18T09:15:00.025Z,LN-02,F23-24,GET /pulse returns 204,First observation
+2026-12-18T09:15:30.025Z,LN-02,F32-33,GET /pulse returns 204,First 30 second interval
+2026-12-18T09:16:00.025Z,LN-02,F41-42,GET /pulse returns 204,Second 30 second interval / purpose unknown

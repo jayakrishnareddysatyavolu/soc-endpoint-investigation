@@ -1,0 +1,3 @@
+| inputlookup soc_l2_07.csv
+| where source_type="FIM" AND path="/home/svc_sync/.ssh/authorized_keys" AND (operation="modified" OR operation="created")
+| table utc asset id operation path

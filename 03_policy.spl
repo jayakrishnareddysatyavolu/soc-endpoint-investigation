@@ -1,0 +1,3 @@
+| inputlookup soc_l2_07.csv
+| where source_type="sshd" AND user="svc_sync" AND result="accepted" AND (src_ip!="10.44.8.5" OR method!="publickey")
+| table utc asset id user src_ip src_port method sshd_pid

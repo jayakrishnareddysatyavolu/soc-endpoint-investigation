@@ -1,0 +1,22 @@
+name: Velociraptor
+version: 0.77.6
+commit: a75893e0d
+build_time: "2026-12-22T06:18:58Z"
+compiler: go1.27.2
+system: darwin
+architecture: amd64
+PASS  Velociraptor windows 5 records
+PASS  Velociraptor linux 5 records
+PASS  Velociraptor keys 2 records
+K1 2026-12-18T09:10:00Z LN-02 ['K-A']
+K2 2026-12-18T09:14:48Z LN-02 ['K-A', 'K-B']
+B1 2026-12-18T09:12:30Z LN-02 publickey
+L1 2026-12-18T09:14:25Z LN-02 password
+L2 2026-12-18T09:14:26Z LN-02 login
+L3 2026-12-18T09:14:41Z LN-02 write
+L4 2026-12-18T09:14:43Z LN-02 modified
+W1 2026-12-18T09:14:02Z WIN-07 powershell.exe
+W2 2026-12-18T09:14:04Z WIN-07 powershell.exe
+W3 2026-12-18T09:14:06Z WIN-07 powershell.exe
+W4 2026-12-18T09:14:20Z WIN-07 ssh.exe
+W5 2026-12-18T09:14:21Z WIN-07 ssh.exe

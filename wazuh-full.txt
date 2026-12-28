@@ -1,0 +1,209 @@
+Starting wazuh-logtest v4.14.0
+Type one log per line
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 18 09:12:30 LN-02 sshd[2850]: Accepted publickey for svc_sync from 10.44.8.5 port 49220 ssh2'
+	timestamp: 'Dec 18 09:12:30'
+	hostname: 'LN-02'
+	program_name: 'sshd'
+
+**Phase 2: Completed decoding.
+	name: 'sshd'
+	parent: 'sshd'
+	dstuser: 'svc_sync'
+	srcip: '10.44.8.5'
+	srcport: '49220'
+
+**Phase 3: Completed filtering (rules).
+	id: '5715'
+	level: '3'
+	description: 'sshd: authentication success.'
+	groups: '['syslog', 'sshd', 'authentication_success']'
+	firedtimes: '1'
+	gdpr: '['IV_32.2']'
+	gpg13: '['7.1', '7.2']'
+	hipaa: '['164.312.b']'
+	mail: 'False'
+	mitre.id: '['T1078', 'T1021']'
+	mitre.tactic: '['Defense Evasion', 'Persistence', 'Privilege Escalation', 'Initial Access', 'Lateral Movement']'
+	mitre.technique: '['Valid Accounts', 'Remote Services']'
+	nist_800_53: '['AU.14', 'AC.7']'
+	pci_dss: '['10.2.5']'
+	tsc: '['CC6.8', 'CC7.2', 'CC7.3']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: 'Dec 18 09:14:25 LN-02 sshd[3021]: Accepted password for svc_sync from 10.44.8.21 port 51822 ssh2'
+	timestamp: 'Dec 18 09:14:25'
+	hostname: 'LN-02'
+	program_name: 'sshd'
+
+**Phase 2: Completed decoding.
+	name: 'sshd'
+	parent: 'sshd'
+	dstuser: 'svc_sync'
+	srcip: '10.44.8.21'
+	srcport: '51822'
+
+**Phase 3: Completed filtering (rules).
+	id: '5715'
+	level: '3'
+	description: 'sshd: authentication success.'
+	groups: '['syslog', 'sshd', 'authentication_success']'
+	firedtimes: '2'
+	gdpr: '['IV_32.2']'
+	gpg13: '['7.1', '7.2']'
+	hipaa: '['164.312.b']'
+	mail: 'False'
+	mitre.id: '['T1078', 'T1021']'
+	mitre.tactic: '['Defense Evasion', 'Persistence', 'Privilege Escalation', 'Initial Access', 'Lateral Movement']'
+	mitre.technique: '['Valid Accounts', 'Remote Services']'
+	nist_800_53: '['AU.14', 'AC.7']'
+	pci_dss: '['10.2.5']'
+	tsc: '['CC6.8', 'CC7.2', 'CC7.3']'
+**Alert to be generated.
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"W1","utc":"2026-12-18T09:14:02Z","host":"WIN-07","user":"LAB\\mira","source":"Sysmon","event_id":1,"record":4161,"pid":3648,"process_guid":"{8905C3C6-94A2-6943-BC00-000000000100}","image":"powershell.exe","parent_image":"WINWORD.EXE","parent_guid":"{8905C3C6-9476-6943-A900-000000000100}","parent_pid":2460}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	event_id: '1'
+	host: 'WIN-07'
+	id: 'W1'
+	image: 'powershell.exe'
+	parent_guid: '{8905C3C6-9476-6943-A900-000000000100}'
+	parent_image: 'WINWORD.EXE'
+	parent_pid: '2460'
+	pid: '3648'
+	process_guid: '{8905C3C6-94A2-6943-BC00-000000000100}'
+	record: '4161'
+	simulation: 'true'
+	source: 'Sysmon'
+	user: 'LAB\mira'
+	utc: '2026-12-18T09:14:02Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110721'
+	level: '8'
+	description: 'Training case SOC-L2-07 - Word started PowerShell.'
+	groups: '['local', 'endpoint_training']'
+	firedtimes: '1'
+	mail: 'False'
+
+**Alert to be generated.
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"W2","utc":"2026-12-18T09:14:04Z","host":"WIN-07","user":"LAB\\mira","source":"Sysmon","event_id":22,"record":4162,"pid":3648,"process_guid":"{8905C3C6-94A2-6943-BC00-000000000100}","image":"powershell.exe","query":"sync-gw.test","answer":"192.0.2.77"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	answer: '192.0.2.77'
+	event_id: '22'
+	host: 'WIN-07'
+	id: 'W2'
+	image: 'powershell.exe'
+	pid: '3648'
+	process_guid: '{8905C3C6-94A2-6943-BC00-000000000100}'
+	query: 'sync-gw.test'
+	record: '4162'
+	simulation: 'true'
+	source: 'Sysmon'
+	user: 'LAB\mira'
+	utc: '2026-12-18T09:14:04Z'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"W3","utc":"2026-12-18T09:14:06Z","host":"WIN-07","user":"LAB\\mira","source":"Sysmon","event_id":3,"record":4163,"pid":3648,"process_guid":"{8905C3C6-94A2-6943-BC00-000000000100}","image":"powershell.exe","src_ip":"10.44.8.21","src_port":51044,"dst_ip":"192.0.2.77","dst_port":80,"transport":"tcp"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	dst_ip: '192.0.2.77'
+	dst_port: '80'
+	event_id: '3'
+	host: 'WIN-07'
+	id: 'W3'
+	image: 'powershell.exe'
+	pid: '3648'
+	process_guid: '{8905C3C6-94A2-6943-BC00-000000000100}'
+	record: '4163'
+	simulation: 'true'
+	source: 'Sysmon'
+	src_ip: '10.44.8.21'
+	src_port: '51044'
+	transport: 'tcp'
+	user: 'LAB\mira'
+	utc: '2026-12-18T09:14:06Z'
+
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"W4","utc":"2026-12-18T09:14:20Z","host":"WIN-07","user":"LAB\\mira","source":"Sysmon","event_id":1,"record":4164,"pid":4112,"process_guid":"{8905C3C6-94B4-6943-C300-000000000100}","image":"ssh.exe","parent_image":"powershell.exe","parent_guid":"{8905C3C6-94A2-6943-BC00-000000000100}","parent_pid":3648}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	event_id: '1'
+	host: 'WIN-07'
+	id: 'W4'
+	image: 'ssh.exe'
+	parent_guid: '{8905C3C6-94A2-6943-BC00-000000000100}'
+	parent_image: 'powershell.exe'
+	parent_pid: '3648'
+	pid: '4112'
+	process_guid: '{8905C3C6-94B4-6943-C300-000000000100}'
+	record: '4164'
+	simulation: 'true'
+	source: 'Sysmon'
+	user: 'LAB\mira'
+
+	utc: '2026-12-18T09:14:20Z'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"W5","utc":"2026-12-18T09:14:21Z","host":"WIN-07","user":"LAB\\mira","source":"Sysmon","event_id":3,"record":4165,"pid":4112,"process_guid":"{8905C3C6-94B4-6943-C300-000000000100}","image":"ssh.exe","src_ip":"10.44.8.21","src_port":51822,"dst_ip":"10.44.8.32","dst_port":22,"transport":"tcp"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	dst_ip: '10.44.8.32'
+	dst_port: '22'
+	event_id: '3'
+	host: 'WIN-07'
+	id: 'W5'
+	image: 'ssh.exe'
+	pid: '4112'
+	process_guid: '{8905C3C6-94B4-6943-C300-000000000100}'
+	record: '4165'
+	simulation: 'true'
+	source: 'Sysmon'
+	src_ip: '10.44.8.21'
+	src_port: '51822'
+	transport: 'tcp'
+	user: 'LAB\mira'
+
+	utc: '2026-12-18T09:14:21Z'
+
+**Phase 1: Completed pre-decoding.
+	full event: '{"simulation":true,"id":"L4","utc":"2026-12-18T09:14:43Z","host":"LN-02","source":"FIM","operation":"modified","path":"/home/svc_sync/.ssh/authorized_keys","detected_at":"2026-12-18T09:14:43Z","sensor":"lab-file-monitor"}'
+
+**Phase 2: Completed decoding.
+	name: 'json'
+	detected_at: '2026-12-18T09:14:43Z'
+	host: 'LN-02'
+	id: 'L4'
+	operation: 'modified'
+	path: '/home/svc_sync/.ssh/authorized_keys'
+	sensor: 'lab-file-monitor'
+	simulation: 'true'
+	source: 'FIM'
+	utc: '2026-12-18T09:14:43Z'
+
+**Phase 3: Completed filtering (rules).
+	id: '110722'
+	level: '9'
+	description: 'Training case SOC-L2-07 - Sync account key file changed.'
+	groups: '['local', 'endpoint_training']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.
+

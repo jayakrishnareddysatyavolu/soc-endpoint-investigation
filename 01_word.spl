@@ -1,0 +1,3 @@
+| inputlookup soc_l2_07.csv
+| where source_type="Sysmon" AND event_id=1 AND lower(parent_image)="winword.exe" AND (lower(image)="powershell.exe" OR lower(image)="pwsh.exe")
+| table utc asset id user parent_image image pid

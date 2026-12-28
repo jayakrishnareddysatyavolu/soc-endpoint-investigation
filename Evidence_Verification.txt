@@ -1,0 +1,5 @@
+PASS 6 exhibits / original SHA-256 manifest
+PASS Velociraptor / 5 Windows + 5 Linux + 2 inventory rows, no differences
+PASS process GUIDs / source port 51822 / sshd 3021 / session 74 / AUID 1042 / added K-B
+PASS Wazuh archived logtest / 8 input lines / 5715 twice, 110721 and 110722 once each
+PASS Zeek and TShark / 2 DNS pairs, 1 partial SSH, 4 HTTP, 30 and 30 second gaps

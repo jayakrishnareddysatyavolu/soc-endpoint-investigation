@@ -1,0 +1,30 @@
+title: Linux Sync Account Authorized Keys File Changed
+id: 7471d54a-5ee3-418d-945b-10338c5c513e
+status: test
+description: Detects an integrity monitor change to the modeled sync account key file. Confirm the fingerprint and change ticket.
+references:
+    - https://attack.mitre.org/techniques/T1098/004/
+author: Satyavolu Jaya Krishna Reddy
+date: 2026-12-28
+tags:
+    - attack.persistence
+    - attack.t1098.004
+logsource:
+    product: linux
+    service: fim
+    definition: Normalized Linux file integrity records with absolute paths and lowercase actions.
+detection:
+    selection:
+        TargetFilename: '/home/svc_sync/.ssh/authorized_keys'
+        Action:
+            - 'modified'
+            - 'created'
+    condition: selection
+fields:
+    - Computer
+    - TargetFilename
+    - Action
+falsepositives:
+    - Scheduled key rotation by an approved administrator
+    - Configuration management restoring an authorized key
+level: high

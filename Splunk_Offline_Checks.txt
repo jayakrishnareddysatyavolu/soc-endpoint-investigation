@@ -1,0 +1,5 @@
+Offline Python comparisons on 12 CSV rows. No Splunk server or SPL parser was used.
+PASS 01_word expected IDs: W1
+PASS 02_keys expected IDs: L4
+PASS 03_policy expected IDs: L1
+PASS 04_session expected IDs: L2, L3

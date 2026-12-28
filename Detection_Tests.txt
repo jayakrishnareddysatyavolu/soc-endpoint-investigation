@@ -1,0 +1,16 @@
+PASS 6 input checksums
+version: 0.77.6
+Loaded 2 rules (from 2) into 2 log sources and 6 field mappings 
+Consumed 1 messages from log source */linux/fim on 1 rules (609.421µs) 
+Consumed 2 messages from log source process_creation/windows on 1 rules (596.607µs) 
+Completed with 2 hits 
+PASS sigma_case ['L4', 'W1']
+Loaded 2 rules (from 2) into 2 log sources and 6 field mappings 
+Consumed 4 messages from log source process_creation/windows on 1 rules (588.031µs) 
+Consumed 3 messages from log source */linux/fim on 1 rules (566.222µs) 
+Completed with 2 hits 
+PASS sigma_controls ['C3', 'C8']
+PASS yara_case matching files 1 string offsets 12
+PASS yara_positive matching files 1 string offsets 3
+PASS yara_negative matching files 0 string offsets 0
+PASS yara_auth matching files 0 string offsets 0

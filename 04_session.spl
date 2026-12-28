@@ -1,0 +1,4 @@
+| inputlookup soc_l2_07.csv
+| where asset="LN-02" AND source_type="auditd" AND session=74 AND auid=1042
+| sort 0 utc
+| table utc id audit_serial operation session auid sshd_pid path result
